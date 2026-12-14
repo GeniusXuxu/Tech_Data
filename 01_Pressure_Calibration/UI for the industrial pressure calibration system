@@ -1,0 +1,11 @@
+UI for the industrial pressure calibration system
+
+Recently, I developed an HMI-based pressure calibration interface designed for external pressure calibration, working in conjunction with PLC Function Blocks.
+
+pressure calibration system features real-time monitoring and a
+10-interval segmented calibration table (1-100kg) for precision
+pressure mapping
+
+Ormon FB:
+
+OP1_Press_Calibration_C[1](DATA:= arr_PRESS_CALIB_FB_PRESS[1]);
